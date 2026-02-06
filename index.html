@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shopee Malaysia Clone | Online Shopping Made Easy</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+    <!-- Top Utility Bar -->
+    <div class="top-nav">
+        <div class="container container-flex">
+            <div class="top-nav-left">
+                <a href="#">Seller Centre</a>
+                <span class="divider"></span>
+                <a href="#">Download</a>
+                <span class="divider"></span>
+                <span class="follow-us">Follow us on
+                    <i data-lucide="facebook"></i>
+                    <i data-lucide="instagram"></i>
+                </span>
+            </div>
+            <div class="top-nav-right">
+                <a href="#"><i data-lucide="bell" size="16"></i> Notifications</a>
+                <a href="#"><i data-lucide="help-circle" size="16"></i> Help</a>
+                <a href="#"><i data-lucide="globe" size="16"></i> English <i data-lucide="chevron-down" size="16"></i></a>
+                <a href="#" class="bold">Sign Up</a>
+                <span class="divider"></span>
+                <a href="#" class="bold">Login</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Main Header -->
+    <header id="main-header">
+        <div class="container header-content">
+            <div class="logo">
+                <h1 id="brand-logo">Shopee</h1>
+            </div>
+            <div class="search-container">
+                <div class="search-bar">
+                    <input type="text" placeholder="Sign up and get RM15 off shop vouchers. Sign up now!">
+                    <button class="search-btn">
+                        <i data-lucide="search"></i>
+                    </button>
+                </div>
+                <div class="search-keywords">
+                    <a href="#">Sandals</a>
+                    <a href="#">Sling Bag</a>
+                    <a href="#">Powerbank</a>
+                    <a href="#">Face Mask</a>
+                    <a href="#">Laptop</a>
+                </div>
+            </div>
+            <div class="cart-container">
+                <div class="cart-icon">
+                    <i data-lucide="shopping-cart"></i>
+                    <span class="cart-badge">0</span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero-section container">
+            <div class="hero-grid">
+                <div class="main-carousel">
+                    <img src="https://images.unsplash.com/photo-1607082348824-0a96f2a4b9da?auto=format&fit=crop&q=80&w=1200&h=450" alt="Promo Banner 1" id="hero-img">
+                    <div class="carousel-nav">
+                        <button class="prev"><i data-lucide="chevron-left"></i></button>
+                        <button class="next"><i data-lucide="chevron-right"></i></button>
+                    </div>
+                </div>
+                <div class="side-banners">
+                    <img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&q=80&w=400&h=220" alt="Sub Banner 1">
+                    <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&q=80&w=400&h=220" alt="Sub Banner 2">
+                </div>
+            </div>
+        </section>
+
+        <!-- Category Grid -->
+        <section class="categories container">
+            <div class="section-header">
+                <h2>CATEGORIES</h2>
+            </div>
+            <div class="category-grid">
+                <!-- Will be populated by JS for cleaner code -->
+            </div>
+        </section>
+
+        <!-- Flash Sale -->
+        <section class="flash-sale container">
+            <div class="flash-header">
+                <div class="flash-logo">
+                    <img src="https://deo.shopeemobile.com/shopee/shopee-pcmall-live-sg/fb56313da2ae0d4430f465c1973cfc40.png" alt="Flash Sale" height="30">
+                    <div class="timer" id="countdown">00:00:00</div>
+                </div>
+                <a href="#" class="view-all">See All <i data-lucide="chevron-right" size="16"></i></a>
+            </div>
+            <div class="flash-grid" id="flash-items">
+                <!-- Products go here -->
+            </div>
+        </section>
+
+        <!-- Daily Discover -->
+        <section class="daily-discover container">
+            <div class="sticky-section-title">
+                <h2>DAILY DISCOVER</h2>
+            </div>
+            <div class="product-grid" id="daily-grid">
+                <!-- Products go here -->
+            </div>
+            <div class="see-more-container">
+                <button class="see-more-btn">See More</button>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+        <div class="container footer-grid">
+            <div class="footer-col">
+                <h3>CUSTOMER SERVICE</h3>
+                <ul>
+                    <li>Help Centre</li>
+                    <li>Shopee Blog</li>
+                    <li>Shopee Care</li>
+                    <li>How to Buy</li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h3>ABOUT SHOPEE</h3>
+                <ul>
+                    <li>About Us</li>
+                    <li>Shopee Careers</li>
+                    <li>Shopee Policies</li>
+                    <li>Privacy Policy</li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h3>PAYMENT</h3>
+                <div class="payment-icons">
+                    <!-- Placeholder icons -->
+                    <span class="payment-box">Visa</span>
+                    <span class="payment-box">Master</span>
+                    <span class="payment-box">FPX</span>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h3>FOLLOW US</h3>
+                <ul class="social-links">
+                    <li><i data-lucide="facebook"></i> Facebook</li>
+                    <li><i data-lucide="instagram"></i> Instagram</li>
+                    <li><i data-lucide="linkedin"></i> LinkedIn</li>
+                </ul>
+            </div>
+        </div>
+        <div class="container footer-bottom">
+            <p>&copy; 2024 Shopee. All Rights Reserved.</p>
+            <p>Country & Region: Singapore | Indonesia | Taiwan | Thailand | Malaysia | Vietnam | Philippines | Brazil | México | Colombia | Chile</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script>
+        // Refresh icons
+        lucide.createIcons();
+    </script>
+</body>
+</html>
